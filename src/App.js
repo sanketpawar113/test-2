@@ -17,6 +17,9 @@ function App() {
         >
           Learn React
         </a>
+        <p>sanket</p>
+        <h2>bhola</h2>
+        <h3>mom dad</h3>
       </header>
     </div>
   );
